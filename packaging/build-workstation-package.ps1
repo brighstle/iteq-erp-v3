@@ -82,7 +82,7 @@ New-Item -ItemType Directory -Force -Path $appRoot, $scriptsRoot, $configRoot, $
 
 if ($NoPublish) {
     Set-Content `
-        -LiteralPath (Join-Path $appRoot ".payload-placeholder.txt") `
+        -LiteralPath (Join-Path $appRoot "payload-placeholder.txt") `
         -Value "Created by packaging\build-workstation-package.ps1 -NoPublish for package layout validation." `
         -Encoding UTF8
 } else {

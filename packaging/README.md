@@ -4,6 +4,12 @@ This folder contains scripts for building Windows installer ZIP packages.
 
 ## Workstation package
 
+First verify that the checkout has the required source files and tooling:
+
+```powershell
+.\packaging\test-workstation-package-readiness.ps1 -RequireWindows
+```
+
 Build the workstation installer ZIP from a Windows machine with the full source tree:
 
 ```powershell

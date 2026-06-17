@@ -80,6 +80,7 @@ Shows the **ITEQ ERP V3** startup screen with PostgreSQL connection placeholders
 From a Windows build machine with the full source tree and .NET 8 SDK:
 
 ```powershell
+.\packaging\test-workstation-package-readiness.ps1 -RequireWindows
 .\packaging\build-workstation-package.ps1
 ```
 

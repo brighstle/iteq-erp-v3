@@ -1,0 +1,38 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.DotSettings.user
+
+## Logs & local config
+logs/
+config/appsettings.shared.json
+config/appsettings.shared.local.json
+src/**/appsettings.*.local.json
+
+## Backups (runtime artifacts)
+backups/database/*
+!backups/database/.gitkeep
+backups/files/*
+!backups/files/.gitkeep
+
+## Data uploads (keep folder, ignore large exports)
+data/imports/*
+!data/imports/.gitkeep
+*.xls
+*.xlsx
+
+## OS
+Thumbs.db
+Desktop.ini
+
+## Packaging — large offline .NET installers (download via packaging\download-prereqs.ps1)
+packaging/prereqs/*.exe
+
+## Legacy (removed stack)
+node_modules/
+
+## Safe archive (local snapshots — optional to commit)
+_archive/

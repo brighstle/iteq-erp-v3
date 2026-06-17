@@ -30,6 +30,8 @@ Desktop.ini
 
 ## Packaging — large offline .NET installers (download via packaging\download-prereqs.ps1)
 packaging/prereqs/*.exe
+artifacts/
+dist/
 
 ## Legacy (removed stack)
 node_modules/

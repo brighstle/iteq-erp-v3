@@ -75,6 +75,22 @@ dotnet run --project src\ITEQ.ERP.Desktop
 
 Shows the **ITEQ ERP V3** startup screen with PostgreSQL connection placeholders.
 
+## Build a Windows workstation installer
+
+From a Windows build machine with the full source tree and .NET 8 SDK:
+
+```powershell
+.\packaging\build-workstation-package.ps1
+```
+
+The generated ZIP is written to `dist\`. Copy it to the workstation, extract it, and run:
+
+```powershell
+.\scripts\install-workstation.ps1 -InstallScope Machine -ApiBaseUrl "http://YOUR-SERVER:5050"
+```
+
+See [packaging/README.md](packaging/README.md) for current-user installs, self-contained packages, and uninstall commands.
+
 ## Logging
 
 - API logs: `logs/ITEQ.ERP.Api-*.log` (rolling daily)
